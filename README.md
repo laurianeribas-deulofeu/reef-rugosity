@@ -10,6 +10,20 @@
 <sup>6</sup>Department of Life Science, Tunghai University, Taichung, Taiwan<br>
 <hr>
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC--BY--NC--SA--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+## Licence
+
+This work is licensed under a
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+(SPDX-License-Identifier: CC-BY-NC-SA-4.0).
+
+You are free to share and adapt this material for non-commercial purposes,
+provided you give appropriate credit and distribute your contributions
+under the same licence.
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 <h2><strong><em>Overview</strong></em></h2>
 <p>This repository contains the dataset and Python program used in the study published in Frontiers in Marine Science titled "Portraying Gradients of Structural Complexity in Coral Reefs Using Fine-Scale Depth Profiles." The research focuses on estimating reef structural complexity through the analysis of fine and coarse scales of rugosity using high-resolution depth profiles.</p><br>
 
